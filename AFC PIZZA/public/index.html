@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AFC Pizza | Freshly Baked Flavor, Every Slice</title>
+    <meta name="description" content="AFC Pizza - Your go-to pizza place in Shorkot Cantt. Enjoy highly affordable, fresh pizzas, burgers, shawarmas, and more!">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;500;600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="container nav-content">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-pizza-slice"></i> AFC Pizza
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="#about">About us</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            
+            <div class="nav-actions">
+                <button class="cart-btn" aria-label="Open Cart">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span class="cart-count">0</span>
+                </button>
+                <a href="tel:0475500035" class="nav-phone"><i class="fa-solid fa-phone"></i> 047-5500035</a>
+                <button class="mobile-toggle" aria-label="Toggle Navigation">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <span class="hero-badge">Serving Shorkot Cantt</span>
+            <h1>Hot. Fresh.<br>Loaded With Flavor.</h1>
+            <p>Delicious pizzas, burgers, shawarmas and more. Freshly baked food made for sharing and enjoying together.</p>
+            
+            <div class="hero-highlights">
+                <div class="highlight"><i class="fa-solid fa-star"></i> 4.0 Rating</div>
+                <div class="highlight"><i class="fa-solid fa-fire"></i> Fresh Pizza Daily</div>
+                <div class="highlight"><i class="fa-solid fa-users"></i> Family Friendly</div>
+            </div>
+
+            <div class="hero-actions">
+                <a href="#menu" class="btn btn-primary">View Menu</a>
+                <a href="tel:0475500035" class="btn btn-secondary"><i class="fa-solid fa-phone"></i> Call to Order</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section class="about section animate-on-scroll slide-up" id="about">
+        <div class="container container-narrow text-center">
+            <h2 class="section-title">Your Local Pizza Spot</h2>
+            <div class="title-underline"></div>
+            <p class="lead-text">
+                AFC Pizza is a popular pizza restaurant located in Shorkot Cantonment. Known for its wide variety of pizzas, burgers, shawarmas and fast food, it has become a favorite hangout place for families, students and friends.
+            </p>
+            <p class="secondary-text">
+                Whether you’re craving a classic chicken pizza or a fully loaded special pizza, AFC Pizza serves freshly baked food made for sharing and enjoying together.
+            </p>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu section bg-light animate-on-scroll slide-up" id="menu">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title">Explore Our Menu</h2>
+                <div class="title-underline"></div>
+                <p>Wide variety of mouth-watering flavors at affordable prices.</p>
+            </div>
+            
+            <!-- Category Filters -->
+            <div class="menu-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="pizza">Classic Pizza</button>
+                <button class="filter-btn" data-filter="special">Special Pizza</button>
+                <button class="filter-btn" data-filter="stuffed">Stuffed Crust</button>
+                <button class="filter-btn" data-filter="fastfood">Fast Food</button>
+                <button class="filter-btn" data-filter="snacks">Snacks & Fries</button>
+            </div>
+
+            <!-- Menu Grid -->
+            <div class="menu-grid">
+                
+                <!-- Classic Pizza -->
+                <div class="menu-card" data-category="pizza">
+                    <div class="menu-card-img"><i class="fa-solid fa-pizza-slice"></i></div>
+                    <div class="menu-card-content">
+                        <h3>Chicken Tikka Pizza</h3>
+                        <p>Traditional local spice, loaded with tikka chicken.</p>
+                        <div class="menu-actions-row">
+                            <span class="price">Rs 450</span>
+                            <button class="btn btn-sm btn-outline-primary add-to-cart" data-id="1" data-name="Chicken Tikka Pizza" data-price="450">
+                                <i class="fa-solid fa-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="pizza">
+                    <div class="menu-card-img"><i class="fa-solid fa-pizza-slice"></i></div>
+                    <div class="menu-card-content">
+                        <h3>Chicken Fajita Pizza</h3>
+                        <p>Mexican style fajita chicken with green peppers & cheese.</p>
+                        <div class="menu-actions-row">
+                            <span class="price">Rs 480</span>
+                            <button class="btn btn-sm btn-outline-primary add-to-cart" data-id="2" data-name="Chicken Fajita Pizza" data-price="480">
+                                <i class="fa-solid fa-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="pizza">
+                    <div class="menu-card-img"><i class="fa-solid fa-pizza-slice"></i></div>
+                    <div class="menu-card-content">
+                        <h3>Chicken Supreme Pizza</h3>
+                        <p>Loaded with chicken, smoked chicken, olives & sweet corn.</p>
+                        <div class="menu-actions-row">
+                            <span class="price">Rs 520</span>
+                            <button class="btn btn-sm btn-outline-primary add-to-cart" data-id="3" data-name="Chicken Supreme Pizza" data-price="520">
+                                <i class="fa-solid fa-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Special Pizza -->
+                <div class="menu-card" data-category="special">
+                    <div class="menu-card-img"><i class="fa-solid fa-pepper-hot"></i></div>
+                    <div class="menu-card-content">
+                        <h3>Peri Peri Pizza</h3>
+                        <p>Marinated peri peri chicken chunks with jalapenos.</p>
+                        <div class="menu-actions-row">
+                            <span class="price">Rs 550</span>
+                            <button class="btn btn-sm btn-outline-primary add-to-cart" data-id="4" data-name="Peri Peri Pizza" data-price="550">
+                                <i class="fa-solid fa-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="special">
+                    <div class="menu-card-img"><i class="fa-solid fa-fire-burner"></i></div>
+                    <div class="menu-card-content">
+                        <h3>Malai Boti Pizza</h3>
+                        <p>Creamy malai boti chicken chunks, perfectly baked.</p>
+                        <div class="menu-actions-row">
+                            <span class="price">Rs 550</span>
+                            <button class="btn btn-sm btn-outline-primary add-to-cart" data-id="5" data-name="Malai Boti Pizza" data-price="550">
+                                <i class="fa-solid fa-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="special">
+                    <div class="menu-card-img"><i class="fa-solid fa-drumstick-bite"></i></div>
+                    <div class="menu-card-content">
+                        <h3>Behari Pizza</h3>
+                        <p>Spicy behari chicken with traditional local spices.</p>
+                        <div class="menu-actions-row">
+                            <span class="price">Rs 560</span>
+                            <button class="btn btn-sm btn-outline-primary add-to-cart" data-id="6" data-name="Behari Pizza" data-price="560">
+                                <i class="fa-solid fa-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Stuffed Crust Pizza -->
+                <div class="menu-card" data-category="stuffed">
+                    <div class="menu-card-img"><i class="fa-solid fa-ring"></i></div>
+                    <div class="menu-card-content">
+                        <h3>Kabab Stuffed Pizza</h3>
+                        <p>Crust is perfectly stuffed with hot chicken kabab pieces.</p>
+                        <div class="menu-actions-row">
+                            <span class="price">Rs 650</span>
+                            <button class="btn btn-sm btn-outline-primary add-to-cart" data-id="7" data-name="Kabab Stuffed Pizza" data-price="650">
+                                <i class="fa-solid fa-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="stuffed">
+                    <div class="menu-card-img"><i class="fa-solid fa-crown"></i></div>
+                    <div class="menu-card-content">
+                        <h3>Crown Crust Pizza</h3>
+                        <p>Beautiful crown shaped crust loaded with flavor.</p>
+                        <div class="menu-actions-row">
+                            <span class="price">Rs 680</span>
+                            <button class="btn btn-sm btn-outline-primary add-to-cart" data-id="8" data-name="Crown Crust Pizza" data-price="680">
+                                <i class="fa-solid fa-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Fast Food -->
+                <div class="menu-card" data-category="fastfood">
+                    <div class="menu-card-img"><i class="fa-solid fa-burger"></i></div>
+                    <div class="menu-card-content">
+                        <h3>Zinger Burger</h3>
+                        <p>Crispy fried chicken breast piece with mayo and lettuce.</p>
+                        <div class="menu-actions-row">
+                            <span class="price">Rs 350</span>
+                            <button class="btn btn-sm btn-outline-primary add-to-cart" data-id="9" data-name="Zinger Burger" data-price="350">
+                                <i class="fa-solid fa-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="fastfood">
+                    <div class="menu-card-img"><i class="fa-solid fa-layer-group"></i></div>
+                    <div class="menu-card-content">
+                        <h3>Tower Burger</h3>
+                        <p>Double decker burger with double patties, and cheese.</p>
+                        <div class="menu-actions-row">
+                            <span class="price">Rs 450</span>
+                            <button class="btn btn-sm btn-outline-primary add-to-cart" data-id="10" data-name="Tower Burger" data-price="450">
+                                <i class="fa-solid fa-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Snacks & Fries -->
+                <div class="menu-card" data-category="snacks">
+                    <div class="menu-card-img"><i class="fa-solid fa-drumstick-bite"></i></div>
+                    <div class="menu-card-content">
+                        <h3>Hot Wings (10 Pcs)</h3>
+                        <p>Spicy coated and deeply fried hot chicken wings.</p>
+                        <div class="menu-actions-row">
+                            <span class="price">Rs 380</span>
+                            <button class="btn btn-sm btn-outline-primary add-to-cart" data-id="11" data-name="Hot Wings" data-price="380">
+                                <i class="fa-solid fa-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="snacks">
+                    <div class="menu-card-img"><i class="fa-solid fa-bowl-food"></i></div>
+                    <div class="menu-card-content">
+                        <h3>Loaded Fries</h3>
+                        <p>French fries dripping with cheese, jalapenos and chicken bits.</p>
+                        <div class="menu-actions-row">
+                            <span class="price">Rs 350</span>
+                            <button class="btn btn-sm btn-outline-primary add-to-cart" data-id="12" data-name="Loaded Fries" data-price="350">
+                                <i class="fa-solid fa-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="snacks">
+                    <div class="menu-card-img"><i class="fa-solid fa-hotdog"></i></div>
+                    <div class="menu-card-content">
+                        <h3>Zinger Shawarma</h3>
+                        <p>Crispy chunks of zinger wrapped in fresh pita with local spices.</p>
+                        <div class="menu-actions-row">
+                            <span class="price">Rs 250</span>
+                            <button class="btn btn-sm btn-outline-primary add-to-cart" data-id="13" data-name="Zinger Shawarma" data-price="250">
+                                <i class="fa-solid fa-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            
+            <div class="menu-actions text-center mt-4">
+                <a href="tel:0475500035" class="btn btn-primary">Call to Order Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us & Special Features -->
+    <section class="features section animate-on-scroll slide-up" id="features">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title">Why Choose Us</h2>
+                <div class="title-underline"></div>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-box">
+                    <div class="feature-icon"><i class="fa-solid fa-fire"></i></div>
+                    <h3>Freshly Baked Pizza</h3>
+                    <p>Every order is made fresh from scratch, straight out of the oven.</p>
+                </div>
+                <div class="feature-box">
+                    <div class="feature-icon"><i class="fa-solid fa-tags"></i></div>
+                    <h3>Affordable Prices</h3>
+                    <p>Premium taste without breaking the bank for students and locals.</p>
+                </div>
+                <div class="feature-box">
+                    <div class="feature-icon"><i class="fa-solid fa-list-ul"></i></div>
+                    <h3>Wide Menu Variety</h3>
+                    <p>From pizzas to burgers and shawarmas, we have everything to crave.</p>
+                </div>
+                <div class="feature-box">
+                    <div class="feature-icon"><i class="fa-solid fa-users"></i></div>
+                    <h3>Family Environment</h3>
+                    <p>Clean and cozy dining area perfect for family gatherings.</p>
+                </div>
+                <div class="feature-box">
+                    <div class="feature-icon"><i class="fa-solid fa-bolt"></i></div>
+                    <h3>Quick Service</h3>
+                    <p>Fast preparation so you don't have to wait hungry.</p>
+                </div>
+                <div class="feature-box">
+                    <div class="feature-icon"><i class="fa-solid fa-utensils"></i></div>
+                    <h3>All You Can Eat</h3>
+                    <p>Special dining packages for those big hunger moments.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery section bg-dark animate-on-scroll slide-up" id="gallery">
+        <div class="container">
+            <div class="section-header text-center text-white">
+                <h2 class="section-title">Fresh from the Oven</h2>
+                <div class="title-underline light"></div>
+                <p>A glimpse into our restaurant and our freshly prepared food.</p>
+            </div>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item large">
+                    <img src="images/gallery_pizza.png" alt="Close-up of freshly baked cheesy pizza at AFC Pizza">
+                    <div class="gallery-overlay">
+                        <i class="fa-solid fa-magnifying-glass-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/gallery_interior.png" alt="AFC Pizza cozy dining environment">
+                    <div class="gallery-overlay">
+                        <i class="fa-solid fa-magnifying-glass-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/gallery_food.png" alt="Delicious spread of burgers and loaded fries">
+                    <div class="gallery-overlay">
+                        <i class="fa-solid fa-magnifying-glass-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item wide">
+                    <img src="images/gallery_dining.png" alt="People enjoying food at AFC Pizza Shorkot Cantt">
+                    <div class="gallery-overlay">
+                        <i class="fa-solid fa-magnifying-glass-plus"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews section animate-on-scroll slide-up" id="reviews">
+        <div class="container container-narrow">
+            <div class="section-header text-center">
+                <h2 class="section-title">Loved by Shorkot Cantt</h2>
+                <div class="title-underline"></div>
+                <div class="review-badge">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+                    </div>
+                    <span><strong>4.0 Rating</strong> out of 254 Reviews</span>
+                </div>
+            </div>
+            
+            <div class="reviews-slider">
+                <div class="review-card">
+                    <i class="fa-solid fa-quote-left quote-icon"></i>
+                    <p>"Great taste and highly affordable prices. The best pizza place around Shorkot Cantt. We always order the Supreme Pizza!"</p>
+                    <h4>- Local Customer</h4>
+                </div>
+                <div class="review-card">
+                    <i class="fa-solid fa-quote-left quote-icon"></i>
+                    <p>"Very good place to hang out with friends. Their loaded fries and zinger burgers are extremely tasty and fresh."</p>
+                    <h4>- Student</h4>
+                </div>
+                <div class="review-card">
+                    <i class="fa-solid fa-quote-left quote-icon"></i>
+                    <p>"Perfect family dining atmosphere. The kids love their customized kids' menu and the service is always very quick."</p>
+                    <h4>- Family Guest</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location & Contact Section -->
+    <section class="contact section bg-light animate-on-scroll zoom-in" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h2 class="section-title">Visit Us</h2>
+                    <div class="title-underline align-left"></div>
+                    <p>Come try the best fast food in Shorkot Cantonment today!</p>
+                    
+                    <ul class="info-list">
+                        <li>
+                            <i class="fa-solid fa-location-dot"></i>
+                            <div>
+                                <strong>Address</strong>
+                                <span>Main Bazar, Shorkot Cantonment, Pakistan</span>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-phone"></i>
+                            <div>
+                                <strong>Phone</strong>
+                                <span>047-5500035</span>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-clock"></i>
+                            <div>
+                                <strong>Working Hours</strong>
+                                <span>Open Daily – 11:00 AM to 11:30 PM</span>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-wallet"></i>
+                            <div>
+                                <strong>Payment</strong>
+                                <span>Cash Only</span>
+                            </div>
+                        </li>
+                    </ul>
+                    
+                    <div class="contact-highlights mt-3">
+                        <span class="badge"><i class="fa-solid fa-child-reaching"></i> Kids Menu</span>
+                        <span class="badge"><i class="fa-solid fa-bag-shopping"></i> Takeaway</span>
+                    </div>
+                    
+                    <a href="tel:0475500035" class="btn btn-primary mt-4"><i class="fa-solid fa-phone"></i> Call Now</a>
+                </div>
+                
+                <div class="map-container">
+                    <!-- Placeholder map area -->
+                    <div class="map-placeholder">
+                        <i class="fa-solid fa-map-location-dot"></i>
+                        <p>Main Bazar, Shorkot Cantonment</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="final-cta animate-on-scroll slide-up">
+        <div class="container text-center">
+            <h2>Ready for Your Next Pizza?</h2>
+            <p>Hot, cheesy, freshly baked pizza made for sharing.</p>
+            <div class="cta-actions">
+                <a href="tel:0475500035" class="btn btn-primary btn-large">Call Now 047-5500035</a>
+                <a href="#menu" class="btn btn-outline btn-large">View Full Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <h3><i class="fa-solid fa-pizza-slice"></i> AFC Pizza</h3>
+                <p>Freshly Baked Flavor, Every Slice.</p>
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 AFC Pizza, Shorkot Cantonment. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Shopping Cart Modal overlay -->
+    <div id="cartModal" class="cart-modal">
+        <div class="cart-content section-card animate-slide-up">
+            <div class="cart-header">
+                <h2>Your Order</h2>
+                <button class="close-cart"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            
+            <div class="cart-body">
+                <div id="cartItems" class="cart-items-list">
+                    <!-- Dynamic Items go here -->
+                    <div class="empty-cart-message">Your cart is currently empty.</div>
+                </div>
+            </div>
+            
+            <div class="cart-footer">
+                <div class="cart-total-row">
+                    <span>Total:</span>
+                    <strong id="cartTotal">Rs 0</strong>
+                </div>
+                
+                <form id="checkoutForm" class="checkout-form">
+                    <input type="text" id="customerName" placeholder="Full Name" required>
+                    <input type="tel" id="customerPhone" placeholder="Phone Number (e.g. 03xx-xxxxxxx)" required>
+                    <button type="submit" class="btn btn-primary w-100 mt-3" id="submitOrderBtn">Place Order (Cash On Delivery)</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast-notification"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
